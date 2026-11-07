@@ -4,7 +4,7 @@
 
 Summary:	Small, safe and fast formatting library
 Name:		fmt
-Version:	12.2.0
+Version:	12.2.1
 Release:	1
 Group:		Development/C++
 License:	BSD
@@ -19,7 +19,7 @@ alternative to printf or as a fast alternative to IOStreams.
 %package -n %{devel}
 Summary:	Development files for libfmt
 Group:		Development/C++
-Requires:	%{libname} = %{version}-%{release}
+Requires:	%{libname} = %{EVRD}
 Provides:	%{name}-devel
 
 %description -n %{devel}
