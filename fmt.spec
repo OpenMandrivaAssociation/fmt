@@ -5,10 +5,10 @@
 Summary:	Small, safe and fast formatting library
 Name:		fmt
 Version:	12.2.1
-Release:	1
+Release:	2
 Group:		Development/C++
 License:	BSD
-URL:		https://fmtlib.org
+URL:		https://fmt.dev
 Source0:	https://github.com/fmtlib/fmt/archive/%{version}/%{name}-%{version}.tar.gz
 BuildSystem:	cmake
 
